@@ -125,6 +125,7 @@ container (no Docker on the development PC).
   needs the approved guard of gladys-p1-monitor; units never seen on a real
   installation); the flows GAS, GASFLOW and WATERFLOW (m³/h, l/h: no unit of
   the core), WATERLEVEL and LOUDNESS (no matching category and unit).
+- Logo (2026-12-09): official, extracted unchanged from the logo symbol of the sprite in the header of qbus.be (symbol-sprite.svg#logo); terms (algemene-voorwaarden) have no logo clause; owner named as the copyright holder in the footer of qbus.be (Qbus Building Intelligence).
 
 ## Next
 

@@ -142,3 +142,5 @@ commands**. When it is on:
 
 Questions and feedback: the Gladys community forum. Source code and issues:
 <https://github.com/LM1LC3N7/gladys-qbus>.
+
+Qbus and its logo are trademarks of Qbus Building Intelligence. This integration is unofficial and is not affiliated with, endorsed or sponsored by Qbus Building Intelligence.

@@ -74,3 +74,5 @@ limitations under the License.
 
 The runtime dependency `mqtt` (<https://github.com/mqttjs/MQTT.js>, MIT
 License) is installed from npm in the image with its own license file.
+
+Qbus and its logo are trademarks of Qbus Building Intelligence. This integration is unofficial and is not affiliated with, endorsed or sponsored by Qbus Building Intelligence.

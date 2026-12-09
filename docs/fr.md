@@ -153,3 +153,5 @@ n'activez pas **Autoriser les commandes de consigne**. Une fois activé :
 
 Questions et retours : le forum de la communauté Gladys. Code source et
 tickets : <https://github.com/LM1LC3N7/gladys-qbus>.
+
+Qbus et son logo sont des marques de Qbus Building Intelligence. Cette intégration est non officielle, sans lien avec Qbus Building Intelligence ni approuvée par Qbus Building Intelligence.
